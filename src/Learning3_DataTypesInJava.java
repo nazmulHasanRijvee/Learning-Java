@@ -27,11 +27,16 @@ public class Learning3_DataTypesInJava {
         String studentName = "Alex";
         String[] names = {"Alex", "John", "David"};
 
-        // Only Reference types can be null
+        // Only Reference types can be null in Java
         String doc = null; // Can throw NullPointerException at runtime
         System.out.println(doc);
 
         doc = ".docx";
+
+        // if we need a primitive type to be null then use its wrapper
+        // like int -> Integer, double -> Double, boolean -> Boolean
+        Integer age2 = null;
+        System.out.println(age2);
 
         /// Reference type using wrappers like int -> Integer, double -> Double etc.
         /// Collection frameworks List/ArrayList, Map/HashMap, Set/HashSet, Queue/LinkedList
