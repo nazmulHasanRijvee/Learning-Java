@@ -12,6 +12,9 @@ public class Learning2_VariablesInJava {
         double studentGpa = 3.85;
         boolean isActive = true;
 
+        // There's also wrapper class like Integer, Long, Double, Boolean etc.
+        // for nullable and collections framework
+
         // Printing Variables
         System.out.println(studentName);
         System.out.println(studentAge);

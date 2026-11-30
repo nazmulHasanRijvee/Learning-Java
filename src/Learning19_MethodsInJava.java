@@ -23,9 +23,10 @@ public class Learning19_MethodsInJava {
         System.out.println("Total price is: " + total + "$");
     }
 
-    /// Important: There's no named parameters in Java instead builder pattern is used
-    // and there's no default or optional parameters in java instead method overloading is used
-    // But we can pass any Data type in the parameter like ArrayList, HashMap, HashSet
+    /// Important: There's no named parameters in Java instead Builder pattern .build()
+    // is used and there's no default or optional parameters in java instead method
+    // overloading is used. But we can pass any Data type in the parameter like ArrayList,
+    // HashMap, HashSet
 
     /// Method with a return type (String, int, double, boolean etc.)
     // return statement returns a value when the method has a non-void return type
@@ -142,5 +143,4 @@ public class Learning19_MethodsInJava {
     // Passing an Array              A copy of the Array object reference is passed
     // Modifying an Array element    The shared Array object changes
     // Reassigning the method        Only the local reference changes
-    // parameter
 }

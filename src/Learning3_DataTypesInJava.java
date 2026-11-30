@@ -23,11 +23,14 @@ public class Learning3_DataTypesInJava {
         // boolean
         boolean isActive = true;
 
+        // There's also wrapper class like Integer, Long, Double, Boolean etc.
+        // for nullable and collection frameworks
+
         /// Reference types: Strings, Arrays, Classes, Interfaces, Enum
         String studentName = "Alex";
         String[] names = {"Alex", "John", "David"};
 
-        // Only Reference types can be null in Java
+        // Only Reference types and wrappers can be null in Java
         String doc = null; // Can throw NullPointerException at runtime
         System.out.println(doc);
 
