@@ -63,7 +63,7 @@ public class Learning7_StringMethodsInJava {
         // Returns a boolean.
         String message = "Welcome to Java Programming";
 
-        // System.out.println(message.contains("Python"));
+        // System.out.println(message.contains("Python")); // false
         System.out.println(message);
 
         /// startsWith() and endsWith() methods
@@ -141,13 +141,6 @@ public class Learning7_StringMethodsInJava {
         String[] parts = filename2.split("\\.");
 
         System.out.println(parts[0]); // Profile
-
-
-
-
-
-
-
 
     }
 

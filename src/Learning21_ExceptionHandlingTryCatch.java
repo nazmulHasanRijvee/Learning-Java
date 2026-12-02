@@ -4,21 +4,11 @@ import java.nio.file.Path;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-/// Creating a custom exception
-class InsufficientBalanceException extends Exception {
-
-    public InsufficientBalanceException(String message) {
-        super(message);
-    }
-
-}
-
 public class Learning21_ExceptionHandlingTryCatch {
 
     public static void main(String[] args) {
         /// Exception is an object representing an abnormal condition that occurs during program
         // execution and disrupts the normal flow of code execution
-        // Java organizes errors and exceptions using an inheritance hierarchy.
         //
         // Throwable is the superclass of all objects that can be thrown and caught in Java.
         // It has two branches:
@@ -124,6 +114,7 @@ public class Learning21_ExceptionHandlingTryCatch {
 
         /// Common Java Exceptions
         // Exception                        When it occurs
+        // ---------                        ---------------
         // ArithmeticException              Invalid integer arithmetic
         // NullPointerException             An operation is attempted on null value
         // ArrayIndexOutOfBoundsException   Invalid array index
@@ -162,6 +153,15 @@ public class Learning21_ExceptionHandlingTryCatch {
         }
 
         System.out.println("Withdrawal successful.");
+    }
+
+}
+
+/// Creating a custom exception
+class InsufficientBalanceException extends Exception {
+
+    public InsufficientBalanceException(String message) {
+        super(message);
     }
 
 }

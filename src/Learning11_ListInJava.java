@@ -33,7 +33,8 @@ public class Learning11_ListInJava {
         /// NOTE: There's also  Arrays.asList() but it can cause unsupported operation issues
         // for some List methods like .clear()
 
-        /// Important: Use List.of() by itself for creating unmodifiable/immutable list instead of Arrays.asList()
+        /// Important: Use List.of() by itself for creating unmodifiable/immutable fixed list
+        // instead of Arrays.asList()
         // So it can't be added, removed, replaced
 
         /// .size() method

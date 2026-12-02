@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 public class Learning19_MethodsInJava {
@@ -92,50 +91,11 @@ public class Learning19_MethodsInJava {
         System.out.println(add(2, 6)); // 8
         System.out.println(add(10, 20, 30)); // 60
         System.out.println(add(12.5, 11.2)); // 23.7
-
-        // Pass-by-Value
-        int value = 10;
-        changeNumber(value);
-        System.out.println(value); // 10
-
-        int[] values = {10, 20, 30};
-        changeFirstElement(values);
-        System.out.println(Arrays.toString(values)); // [100, 20, 30]
-
-        int[]  values2 = {10, 20, 30};
-        replaceArray(values2);
-        System.out.println(Arrays.toString(values2)); // [10, 20, 30]
-
     }
 
     /// How Java passes arguments
     // Java is always Pass-by-Value meaning passes arguments by value (not by data type). When the
     // argument is an object reference, the copied value is the reference itself
-
-    // Consider primitive type int. Here value didn't become 100, when changeNumber(value) is
-    // called Java copies the primitive value 10 into the method parameter and only changes the local
-    // parameter variable. The original value in main() remains 10 and when the method finishes
-    // its local parameter (number) disappears.
-    // This is passs-by-value
-    public static void changeNumber(int number) {
-        number = 100;
-    }
-
-    // Now consider Reference types (like Arrays). Here, the original Array changes because
-    // object and the reference to the object are different things. Java copies the reference
-    // value to the method parameter so both variables refer to the same Array object that's why
-    // the original Array is changed (shared memory List problem)
-    public static void changeFirstElement(int[] numbers) {
-        numbers[0] = 100;
-    }
-
-    // But if we reassign the parameter then we're creating new Array object
-    // So, the references now point to different Arrays and the original Array
-    // is unchanged
-    public static void replaceArray(int[] numbers) {
-        numbers = new int[]{100, 200, 300};
-        System.out.println(Arrays.toString(numbers)); // [100, 200, 300]
-    }
 
     /// The Actual Rule
     // Situation                     What happens

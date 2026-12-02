@@ -3,10 +3,6 @@ import java.util.function.Function;
 
 public class Learning20_LambdaAndMethodExpression {
 
-    public static void cancelNewTask () {
-        System.out.println("Task is Cancelled");
-    }
-
     public static void main(String[] args) {
         /// lambda method and method expression in Java
         // Important: In Java, a lambda must target a functional interface
@@ -62,6 +58,10 @@ public class Learning20_LambdaAndMethodExpression {
         Runnable onCancel = Learning20_LambdaAndMethodExpression::cancelNewTask;
 
         onCancel.run();
+    }
+
+    public static void cancelNewTask () {
+        System.out.println("Task is Cancelled");
     }
 
 }

@@ -26,11 +26,20 @@ public class Learning3_DataTypesInJava {
         // There's also wrapper class like Integer, Long, Double, Boolean etc.
         // for nullable and collection frameworks
 
+        /// Dynamic type alternative: Object in Java
+        Object dynamic = 18;
+
+        System.out.println(dynamic);
+
+        dynamic = "Hi";
+
+        System.out.println(dynamic);
+
         /// Reference types: Strings, Arrays, Classes, Interfaces, Enum
         String studentName = "Alex";
         String[] names = {"Alex", "John", "David"};
 
-        // Only Reference types and wrappers can be null in Java
+        // Only Reference types and wrapper classes can be null in Java
         String doc = null; // Can throw NullPointerException at runtime
         System.out.println(doc);
 
@@ -53,13 +62,13 @@ public class Learning3_DataTypesInJava {
         List<Integer> numbers2 = new ArrayList<>(List.of(1, 2, 3)); // or List.of() for creating an immutable/unmodifiable
 
         // Map
-        Map<String, String> map = new HashMap<>();
+        Map<String, Object> map = new HashMap<>();
         map.put("name", "Nazmul"); // putting a key-value pair
 
         // initializing with value using new HashMap<>(Map.of(...)))
-        Map<String, String> map2 = new HashMap<>(Map.of(
+        Map<String, Object> map2 = new HashMap<>(Map.of(
                 "name", "Nazmul",
-                "age", "23",
+                "age", 23,
                 "Institution", "TMU"
         ));
 

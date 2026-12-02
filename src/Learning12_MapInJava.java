@@ -24,11 +24,13 @@ public class Learning12_MapInJava {
 
         // Declare and initialize with value directly
         // using new HashMap<>(Map.of(...))
-        Map<String, String> map2 = new HashMap<>(Map.of(
+        // Object is the dynamic type in Java
+        Map<String, Object> map2 =
+                new HashMap<>(Map.of(
                         "name", "Nazmul",
-                        "age", "23",
+                        "age", 23,
                         "institution", "TMU"
-        ));
+                ));
 
         System.out.println(map2);
 
@@ -62,7 +64,7 @@ public class Learning12_MapInJava {
         /// .remove() method
         // removes an entry or key-value pair
         // Using the key only or both with the key and value
-        Map<String, Integer> map3 = new HashMap<>(Map.of(
+        Map<String, Object> map3 = new HashMap<>(Map.of(
                 "ok", 200,
                 "unauthorized", 401,
                 "not_found", 404,
@@ -70,7 +72,7 @@ public class Learning12_MapInJava {
         ));
 
         // It can return the removed value
-        int result = map3.remove("not_found");
+        int result = (int) map3.remove("not_found"); // (int) casting is used because of Object
 
         System.out.println(map3);
         System.out.println(result); // 404
@@ -108,7 +110,7 @@ public class Learning12_MapInJava {
 
         /// .values() method
         // returns a Collection containing all the values
-        for (String values : map2.values()) {
+        for (Object values : map2.values()) {
             System.out.println(values);
         }
 
@@ -116,7 +118,7 @@ public class Learning12_MapInJava {
         // This is one of the most useful ways to iterate through a Map.
         // A Map contains entries, where each entry represents one key-value pair.
         // The .entrySet() method gives us a Set of those entries.
-        for (Map.Entry<String, String> entry : map2.entrySet()) {
+        for (Map.Entry<String, Object> entry : map2.entrySet()) {
             System.out.println(entry.getKey() + " -> " + entry.getValue());
         }
 
@@ -126,7 +128,7 @@ public class Learning12_MapInJava {
         /// Copying a Map
         // by passing it as a parameter in new HashMap<>(...)
         // Use Map.copyOf if we want the copy to be unmodifiable
-        Map<String, String> map4 = new HashMap<>(map2);
+        Map<String, Object> map4 = new HashMap<>(map2);
 
         System.out.println(map4.size());
 
@@ -146,14 +148,6 @@ public class Learning12_MapInJava {
         // Later, when users.get(101); Java uses the key's hash information
         // to locate the appropriate internal area and find the matching entry.
         // This is why HashMap is fast-lookup and very efficient
-
-        /// hashCode() and equals()
-        // hashCode () produces an integer hash value for a Key
-        // HashMap uses this information to help determine where an entry should be stored.
-        // equals() checks whether two objects are considered equal.
-        // When HashMap encounters keys with matching hash codes, it uses equality checks
-        // to identify the correct key
-
     }
 
 }

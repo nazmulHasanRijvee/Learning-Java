@@ -4,7 +4,7 @@ public class Learning4_CastingInJava {
         /// Widening casting:
         // Java automatically converted the int value into a double
         // no casting syntax needed
-        // int (32 bits) to double
+        // int to double
         int productPrice = 100;
         double precisePrice = 0;
 

@@ -5,7 +5,7 @@ public class Learning10_ArraysInJava {
 
     public static void main(String[] args) {
         /// Arrays are reference type
-        // It's a mutable. fixed size/length list with better memory efficiency
+        // It's a mutable but fixed size/length list with better memory efficiency
         // used for low-level programming APIs. String[] args in main() is an Array!
 
         /// Declaring and initializing an Array
@@ -30,6 +30,7 @@ public class Learning10_ArraysInJava {
 
         // Extra: Initializing after declaration
         int[] numbers3;
+
         numbers3 = new int[]{1, 2, 3, 4, 5};
                           // 0  1  2  3  4
         System.out.println(Arrays.toString(numbers3));

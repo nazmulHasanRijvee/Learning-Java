@@ -21,12 +21,12 @@ public class Learning8_StringBuilderInJava {
         // creating a new String() object for every operation.
         StringBuilder builder = new StringBuilder("Hello");
 
-        System.out.println(builder);
+        System.out.println(builder); // Hello
 
         builder.append(" ");
         builder.append("Java");
 
-        System.out.println(builder);
+        System.out.println(builder); // Hello Java
         // - String: for ordinary text values such as names, emails, statuses, and messages.
         // - StringBuilder: when we're building or modifying text repeatedly, especially inside loops.
     }
